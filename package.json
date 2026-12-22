@@ -11,6 +11,8 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "git-commit-msg-linter": "^5.0.10"
+    "@types/node": "^26.6.12",
+    "git-commit-msg-linter": "^5.0.10",
+    "typescript": "^7.1.2"
   }
 }

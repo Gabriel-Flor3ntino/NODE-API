@@ -1,9 +1,16 @@
+
 {
   "compilerOptions": {
     "outDir": "./dist",
+    "rootDir": "./",
     "module": "commonjs",
     "target": "es2020",
     "esModuleInterop": true,
-    "allowJs": true
-  }
+    "allowJs": true,
+    "types": ["node", "jest"],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts", "*.ts"],
+  "exclude": ["node_modules", "dist", "coverage"]
 }

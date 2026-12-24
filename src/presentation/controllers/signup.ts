@@ -1,5 +1,5 @@
 import { HttpResponse, HttpRequest } from '../protocols/http'
-import { MissingParamError } from '../errors/missing-param-erroes';
+import { MissingParamError } from '../errors/missing-param-erroes'
 import { badRequest } from '../helpers/http-helper'
 import { Controller } from '../protocols/controller'
 export class SignUpController implements Controller {

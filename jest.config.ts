@@ -1,10 +1,10 @@
 module.exports = {
-  roots: ['<rootDir>/src'],
-  collectCoverageFrom: ['<rootDir>/src/**/*.ts'],
-  coverageDirectory: 'coverage',
-  testEnvironment: 'node',
   preset: '@shelf/jest-mongodb',
+  roots: ['<rootDir>/src'],
+  testEnvironment: 'node',
   transform: {
-    '^.+\\.ts$': 'ts-jest'
-  }
+    '^.+\\.tsx?$': 'ts-jest'
+  },
+  transformIgnorePatterns: ['/node_modules/'],
+  moduleDirectories: ['node_modules']
 }

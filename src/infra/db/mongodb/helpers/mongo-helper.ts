@@ -1,4 +1,4 @@
-import { MongoClient } from 'mongodb'
+import { Collection, MongoClient } from 'mongodb'
 
 export const MongoHelper = {
   client: null as MongoClient | null,
@@ -10,5 +10,13 @@ export const MongoHelper = {
   async disconnect (): Promise<void> {
     await this.client?.close()
     this.client = null
+  },
+
+  getCollection (name: string): Collection {
+    if (!this.client) {
+      throw new Error('MongoDB is not connected')
+    }
+
+    return this.client.db().collection(name)
   }
 }
